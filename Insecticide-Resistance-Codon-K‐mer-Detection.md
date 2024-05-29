@@ -1,4 +1,4 @@
-**Insecticide Resistance Codon K-mer Detection ** by Raquel Lima-Cordon
+**Insecticide Resistance Codon K-mer Detection** by Raquel Lima-Cordon (Last Updated: May 29th 2024)
 
 This tutorial has been prepared to analyze the insecticide resistance gene VGSC. The files required from DADA2 are: ASVBimeras.txt and VGSC2_seqtab.tsv. Keep in mind that these files need filtration, starting by removing bimeras and trimming the ASVs. 
 
